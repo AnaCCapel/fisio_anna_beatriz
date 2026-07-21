@@ -33,17 +33,7 @@
 
  /* decorative arc */
 
- #topo::after {
-     bottom: 0;
-     left: 50%;
-     content: '';
-     width: 150%;
-     height: 122px;
-     position: absolute;
-     background: var(--cream);
-     transform: translateX(-50%);
-     border-radius: 50% 50% 0 0 / 100% 100% 0 0;
- }
+
 
  .hero-badge {
      font-family: 'Comfortaa', sans-serif;
@@ -112,8 +102,6 @@
      animation: fadeUp 1s 0.4s ease both;
  }
 
-
-
  /* nav buttons */
  .hero-nav {
      display: flex;
@@ -158,12 +146,10 @@
  /* social icons */
 
  .hero-social {
-     z-index: 1;
      height: 100%;
-     margin-top: 2rem;
-     gap: 1.2rem;
+     gap: 1.8rem;
      display: flex;
-     margin-top: 2.8rem;
+     margin-top: 1.8rem;
  }
 
  .social-btn {
@@ -188,7 +174,7 @@
  }
 
  .social-btn:hover {
-     transform: scale(1.2);
+     transform: scale(1.4);
  }
 
  /*    SECTION 2 — SOBRE MIM / HABILIDADES    */
